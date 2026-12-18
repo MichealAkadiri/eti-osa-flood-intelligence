@@ -106,7 +106,7 @@ with `app/app.py` as the entry point.
 
 ## Author
 
-Micheal Akadiri — Urban and Regional Planning; GIS, remote sensing and spatial analysis.
+Micheal Akadiri — GIS & Geospatial Data Analyst.
 
 ## Version 2 — Flood Intelligence Dashboard
 
