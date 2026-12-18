@@ -1,0 +1,10 @@
+class,cells,area_km2,share_percent
+Very Low,4,0.00,0.0
+Low,6072,5.74,3.3
+Moderate,79050,74.77,43.5
+High,90855,85.93,49.9
+Very High,5948,5.63,3.3
+Total land scored,181929,172.07,100.0
+High + Very High,96803,91.56,53.2
+Buildings in High/Very High,39249,,58.0
+Mapped buildings total,67694,,100.0

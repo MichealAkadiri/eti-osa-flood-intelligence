@@ -1,0 +1,6 @@
+risk_tier,buildings,footprint_m2,share_pct
+Low,476,171905.0,0.7
+Moderate,34728,8595638.1,51.3
+High,31357,6501948.6,46.3
+Severe,766,207937.9,1.1
+Unclassified,367,57783.1,0.5

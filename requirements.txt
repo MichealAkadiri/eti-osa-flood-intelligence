@@ -1,0 +1,11 @@
+streamlit
+streamlit-folium
+folium
+rasterio
+numpy
+pandas
+geopandas
+scipy
+matplotlib
+Pillow
+pydeck
